@@ -44,7 +44,7 @@ main(Args) ->
 defaults() ->
     #{
         %% One host, or several separated by commas. Clients are spread over the hosts.
-        host => "emqx",
+        host => ["emqx"],
         port => 1883,
         %% Number of topics, and subscribers and publishers per topic.
         topics => 10,
