@@ -223,11 +223,14 @@ run() {
     if (($(nodes) > 1)); then
         set -- "host=$(IFS=,; echo "${hosts[*]}")" "$@"
     fi
-    # Sample the CPU use of each container while the client runs.
+    # Sample the CPU and memory use of each container while the client runs. Each line ends with
+    # the Unix time of its sample.
     (
         while true; do
+            local now
+            now="$(date +%s.%N)"
             docker stats --no-stream --format '{{.Name}} {{.CPUPerc}} {{.MemUsage}}' \
-                "${containers[@]}" 2>/dev/null || true
+                "${containers[@]}" 2>/dev/null | sed "s/\$/ $now/" || true
         done
     ) >"$OUT/$name.stats" &
     local sampler=$!
