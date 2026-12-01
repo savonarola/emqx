@@ -1,0 +1,144 @@
+### n1-sync-redis 17:58:36 load=3.62
+  delivered => 9002000,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 28,p50 => 11,p99 => 22,p90 => 18,p999 => 24},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 299,published => 90020,
+cpu omp-load-emqx avg 141% max 154%
+cpu omp-load-client avg 181% max 193%
+cpu omp-load-db avg 5% max 11%
+### n1-sync-mysql 18:03:54 load=4.96
+  delivered => 8997400,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 521,p50 => 59,p99 => 330,p90 => 185,p999 => 441},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 299,published => 89974,
+cpu omp-load-emqx avg 170% max 223%
+cpu omp-load-client avg 211% max 293%
+cpu omp-load-db avg 31% max 45%
+### n1-sync-postgresql 18:09:21 load=8.62
+  delivered => 9001700,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 41,p50 => 10,p99 => 21,p90 => 16,p999 => 26},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 299,published => 90017,
+cpu omp-load-emqx avg 141% max 159%
+cpu omp-load-client avg 182% max 197%
+cpu omp-load-db avg 24% max 46%
+### n1-sync-plain 18:14:41 load=5.61
+  delivered => 9001700,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 15,p50 => 3,p99 => 11,p90 => 9,p999 => 13},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 299,published => 90017,
+cpu omp-load-emqx avg 119% max 123%
+cpu omp-load-client avg 160% max 165%
+cpu omp-load-db avg 0% max 0%
+### n1-async-redis 18:19:59 load=5.66
+  delivered => 22500300,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 72,p50 => 31,p99 => 59,p90 => 52,p999 => 63},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 2997,published => 900012,
+cpu omp-load-emqx avg 130% max 135%
+cpu omp-load-client avg 219% max 231%
+cpu omp-load-db avg 7% max 8%
+### n1-async-mysql 18:25:17 load=3.44
+  delivered => 22500200,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 451,p50 => 89,p99 => 221,p90 => 149,p999 => 340},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 2996,published => 900008,
+cpu omp-load-emqx avg 119% max 130%
+cpu omp-load-client avg 181% max 191%
+cpu omp-load-db avg 24% max 37%
+### n1-async-postgresql 18:30:42 load=8.04
+  delivered => 22500250,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 176,p50 => 30,p99 => 66,p90 => 55,p999 => 77},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 2996,published => 900010,
+cpu omp-load-emqx avg 115% max 120%
+cpu omp-load-client avg 188% max 193%
+cpu omp-load-db avg 20% max 25%
+### n1-async-plain 18:36:01 load=4.58
+  delivered => 22500200,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 7,p50 => 0,p99 => 0,p90 => 0,p999 => 1},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 2996,published => 900008,
+cpu omp-load-emqx avg 186% max 193%
+cpu omp-load-client avg 351% max 356%
+cpu omp-load-db avg 0% max 0%
+### n3-sync-redis 18:41:18 load=4.17
+  delivered => 9001900,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 278,p50 => 8,p99 => 15,p90 => 12,p999 => 17},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 299,published => 90019,
+cpu omp-load-emqx2 avg 54% max 98%
+cpu omp-load-emqx3 avg 54% max 59%
+cpu omp-load-emqx avg 54% max 58%
+cpu omp-load-client avg 143% max 186%
+cpu omp-load-db avg 5% max 10%
+### n3-sync-mysql 18:46:45 load=7.27
+  delivered => 9002000,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 297,p50 => 21,p99 => 84,p90 => 38,p999 => 171},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 299,published => 90020,
+cpu omp-load-emqx2 avg 61% max 67%
+cpu omp-load-emqx3 avg 62% max 69%
+cpu omp-load-emqx avg 63% max 69%
+cpu omp-load-client avg 167% max 182%
+cpu omp-load-db avg 29% max 53%
+### n3-sync-postgresql 18:52:21 load=5.28
+  delivered => 9001900,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 293,p50 => 10,p99 => 19,p90 => 14,p999 => 27},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 299,published => 90019,
+cpu omp-load-emqx2 avg 53% max 59%
+cpu omp-load-emqx3 avg 54% max 59%
+cpu omp-load-emqx avg 53% max 59%
+cpu omp-load-client avg 143% max 154%
+cpu omp-load-db avg 23% max 47%
+### n3-sync-plain 18:57:48 load=3.32
+  delivered => 9002000,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 21,p50 => 7,p99 => 13,p90 => 11,p999 => 15},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 299,published => 90020,
+cpu omp-load-emqx2 avg 45% max 47%
+cpu omp-load-emqx3 avg 44% max 46%
+cpu omp-load-emqx avg 45% max 47%
+cpu omp-load-client avg 122% max 128%
+cpu omp-load-db avg 0% max 0%
+### n3-async-redis 19:03:14 load=0.85
+  delivered => 22500225,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 64,p50 => 25,p99 => 55,p90 => 49,p999 => 57},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 2997,published => 900009,
+cpu omp-load-emqx2 avg 51% max 53%
+cpu omp-load-emqx3 avg 52% max 54%
+cpu omp-load-emqx avg 51% max 53%
+cpu omp-load-client avg 207% max 212%
+cpu omp-load-db avg 7% max 8%
+### n3-async-mysql 19:08:42 load=4.22
+  delivered => 22500225,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 678,p50 => 47,p99 => 146,p90 => 90,p999 => 262},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 2997,published => 900009,
+cpu omp-load-emqx2 avg 62% max 68%
+cpu omp-load-emqx3 avg 63% max 69%
+cpu omp-load-emqx avg 62% max 68%
+cpu omp-load-client avg 227% max 244%
+cpu omp-load-db avg 40% max 52%
+### n3-async-postgresql 19:14:14 load=6.42
+  delivered => 22500250,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 151,p50 => 21,p99 => 61,p90 => 49,p999 => 75},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 2997,published => 900010,
+cpu omp-load-emqx2 avg 60% max 66%
+cpu omp-load-emqx3 avg 62% max 67%
+cpu omp-load-emqx avg 61% max 68%
+cpu omp-load-client avg 248% max 255%
+cpu omp-load-db avg 37% max 43%
+### n3-async-plain 19:19:41 load=4.20
+  delivered => 22500250,catchup_ms => undefined,drain_ms => 0,
+  latency_ms => #{max => 7,p50 => 0,p99 => 0,p90 => 0,p999 => 1},
+      #{missing => 0,backwards => 0,broker_disconnects => 0,
+  publish_failed => 0,publish_rate => 2997,published => 900010,
+cpu omp-load-emqx2 avg 61% max 68%
+cpu omp-load-emqx3 avg 63% max 70%
+cpu omp-load-emqx avg 61% max 69%
+cpu omp-load-client avg 268% max 289%
+cpu omp-load-db avg 0% max 0%
